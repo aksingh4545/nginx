@@ -1,0 +1,5 @@
+.venv/
+nginx/logs/
+nginx/temp/
+__pycache__/
+*.pyc
